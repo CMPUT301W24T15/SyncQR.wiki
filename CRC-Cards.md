@@ -2,64 +2,69 @@
 
 ### Event
 
-| Responsibility                                     | Collaborators                               |
-|----------------------------------------------------|---------------------------------------------|
-| Know event details (title, description, time)      | Organizer                                   |
-| Generate and know its QR code for check-in         | QRCodeGenerator                             |
-| Track and list attendees checked in                | Attendee                                    |
-| Promote event with a QR code                       | QRCodeGenerator                             |
-| Show event location and attendee check-ins on map  | LocationTracking                            |
-| Track number of check-ins per attendee             | Attendee                                    |
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Knows its poster |  |
+| Knows its QR Code for checking-in | QRCodeGenerator, CheckinSystem |
+| Knows the list of attendees checked in |  |
+| Knows its promotion QR Code |  |
+| Knows its map showing where the users are checking-in from |  |
+| Knows how many times each attendee has checked into the event | Organizer, Attendee |
 
-### QRCodeGenerator
+## QRCodeGenerator
 
-| Responsibility                             | Collaborators                  |
-|--------------------------------------------|--------------------------------|
-| Generate QR code for event check-in        | Event                          |
-| Generate QR code for event promotion       | Event                          |
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Generates a reusable QR Code for checking-in | Event |
+| Generates a unique promotion QR Code | Event |
 
-### CheckinSystem
+## CheckinSystem
 
-| Responsibility                         | Collaborators                  |
-|----------------------------------------|--------------------------------|
-| Validate QR code and check in attendee | Event, Attendee                |
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Recognizes a QRCode and check-in to the corresponding event | Event |
 
-### LocationTracking
+## LocationTracking
 
-| Responsibility                         | Collaborators                  |
-|----------------------------------------|--------------------------------|
-| Track and show locations of check-ins  | Event                          |
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Knows the location of user | User |
 
-### Profile
+## Profile
 
-| Responsibility                         | Collaborators                  |
-|----------------------------------------|--------------------------------|
-| Store user information (name, email)   | User                           |
-| Store event attendance history         | User, Event                    |
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Knows its profile picture |  |
+| Edits / Removes its profile picture |  |
+| Knows information such as name, homepage, and contact information |  |
+| Edits information such as name, homepage, and contact information | Attendee |
 
-### User
+## User
 
-| Responsibility                         | Collaborators                  |
-|----------------------------------------|--------------------------------|
-| Register and manage profile            | Profile                        |
-| Attend events, check in via QR code    | Event, CheckinSystem           |
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Edits the option of enable or disable geolocation tracking for event verification | Location Tracking |
 
-### Organizer
+## Organizer
 
-| Responsibility                         | Collaborators                  |
-|----------------------------------------|--------------------------------|
-| Create and manage events               | Event                          |
-| Review event attendance and analytics  | Event                          |
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Knows the events created | Event |
+| Edits the events created (adding poster, changing information) | Event |
 
-### Attendee
+## Attendee
 
-| Responsibility                         | Collaborators                  |
-|----------------------------------------|--------------------------------|
-| Check in to events                     | Event, CheckinSystem           |
-| View personal event history            | Profile                        |
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Receive push notifications with important updates from the event organizers | Profile, Event |
 
-### Administrator
+## Administrator
 
-| Responsibility                         | Collaborators                  |
-|----------------------------------------|--------------------------------|
-| Oversee system, manage users and events| User, Organizer, Event         |
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Knows all events | Event |
+| Knows all profiles | Profile |
+| Knows all images |  |
+| Remove events | Event |
+| Remove profiles | Profile |
+| Remove images |  |
