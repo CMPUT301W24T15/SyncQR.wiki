@@ -43,7 +43,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| Edits the option of enable or disable geolocation tracking for event verification | Location Tracking |
+| Edits the option of enable or disable geolocation tracking for event verification | LocationTracking |
 
 ## Organizer
 
