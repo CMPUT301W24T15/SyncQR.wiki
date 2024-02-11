@@ -1,6 +1,6 @@
-## CRC Cards
+### CRC Cards
 
-### Event
+## Event
 
 | Responsibility | Collaborators |
 |----------------|---------------|
