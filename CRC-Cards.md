@@ -68,3 +68,10 @@
 | Remove events | Event |
 | Remove profiles | Profile |
 | Remove images |  |
+
+## Database
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Store all information about events | Event |
+| Store all information about user profiles | Profile |
+| Allow system to accquire or update data when needed | Organizer, Administrator |
