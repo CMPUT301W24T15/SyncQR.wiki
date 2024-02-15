@@ -15,7 +15,7 @@ Requirments: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/view
 | hiren1 | hirenpatel10 |
 
 # 2. Meeting Record
-* [Meeting 1](https://github.com/CMPUT301W24T15/SyncQR.wiki.git)
+* [Meeting 1](https://github.com/CMPUT301W24T15/SyncQR/wiki/Meeting-1:--Feb-11,-2024)
 
 ***
 
