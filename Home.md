@@ -1,1 +1,24 @@
-Welcome to the SyncQR wiki!
+**Welcome to the SyncQR wiki!**
+
+Requirments: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
+
+***
+
+# 1. Group Member
+| CCID | Username |
+|----------------|---------------|
+| zhiyua15 | ZHIYUA15 |
+| hanqin10 | henryzhu0906 |
+| kmiao | Kiyuu-o |
+| yiqing17 | oct31yrika |
+| xchen23 | ChelseaXC |
+| hiren1 | hirenpatel10 |
+
+# 2. Meeting Record
+*
+
+***
+
+# Part 2
+* [Backlog](https://github.com/orgs/CMPUT301W24T15/projects/1/views/1)
+* [CRC Cards](https://github.com/CMPUT301W24T15/SyncQR.wiki.git)
