@@ -1,6 +1,6 @@
-**Welcome to the SyncQR wiki!**
+# **Welcome to the SyncQR wiki!**
 
-Requirments: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
+Requirements: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
 
 ***
 
@@ -24,3 +24,7 @@ Requirments: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/view
 * [Backlog](https://github.com/orgs/CMPUT301W24T15/projects/1/views/1)
 * [CRC Cards](https://github.com/CMPUT301W24T15/SyncQR.wiki.git)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T15/SyncQR.wiki.git)
+
+***
+
+
