@@ -1,4 +1,15 @@
+# User Interface Mockups:
 
+***
+
+![2024-02-16_002234](https://github.com/CMPUT301W24T15/SyncQR/assets/97127926/cb95fa2f-9867-4ea0-af0a-a91ca73c0dd6)
+![2024-02-16_002106](https://github.com/CMPUT301W24T15/SyncQR/assets/97127926/3b878060-82b4-4ac7-bdaa-af2c3c10cda5)
+![2024-02-16_001837](https://github.com/CMPUT301W24T15/SyncQR/assets/97127926/01a05d44-8d65-4ecd-9ec0-fd9d74ec2f6d)
+![2024-02-16_001816](https://github.com/CMPUT301W24T15/SyncQR/assets/97127926/5a68ad2f-a062-482d-a5d5-28e62e62a814)
+
+# Storyboard Sequences
+
+***
 
 
 ## Figma Page
@@ -10,16 +21,9 @@ https://www.figma.com/file/HM4JesKiCxFTO1hhwHohQF/Sync-QR---Cmput-301?type=desig
 **and then ![2024-02-15_221614](https://github.com/CMPUT301W24T15/SyncQR/assets/97127926/0fb90a11-bcf7-4dba-b395-cac8c895ab4d) to present**
 **Starting Page**
 ![Starting Page](https://github.com/CMPUT301W24T15/SyncQR/assets/122125461/2cbd967c-fac3-4153-af78-462a84831c9d)  
-![Login Page (for Attendees ONLY)](https://github.com/CMPUT301W24T15/SyncQR/assets/122125461/332843ee-a12e-4af4-9dc0-6f746c1c5853)
-![Login Page (for Admin and Organizer ONLY)](https://github.com/CMPUT301W24T15/SyncQR/assets/122125461/1c21c40f-4f74-455e-98d2-2b65a58e106d)
 
-***1.1 Multi-User Interaction***
+***1.Multi-User Interaction:***
 When users open the app, they first need to choose their roles. This helps to distinguish between organizers and attendees with different app roles and permissions.
-***1.2 Login Page for Attendee***
-To log in as an Attendee, the user should provide the username and the password. Or, the attendee can choose to continue as a guest instead.
-***1.3 Login Page for Organizer / Admin***
-To log in as an Organizer or an Administrator, the user should provide the username and the password.
-
 
 ## **Download the pdf framework**
 [figma2.pdf](https://github.com/CMPUT301W24T15/SyncQR/files/14307433/figma2.pdf)
