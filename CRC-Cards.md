@@ -1,5 +1,3 @@
-### CRC Cards
-
 ## Event
 
 | Responsibility | Collaborators |
