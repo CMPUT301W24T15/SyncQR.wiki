@@ -22,7 +22,7 @@ Requirements: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/vie
 
 # Part 2
 * [Backlog](https://github.com/orgs/CMPUT301W24T15/projects/1/views/1)
-* [CRC Cards](https://github.com/CMPUT301W24T15/SyncQR.wiki.git)
+* [CRC Cards](https://github.com/CMPUT301W24T15/SyncQR/wiki/CRC-Cards)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T15/SyncQR/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
 ***
