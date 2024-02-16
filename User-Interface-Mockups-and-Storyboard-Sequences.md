@@ -14,5 +14,4 @@ https://www.figma.com/file/HM4JesKiCxFTO1hhwHohQF/Sync-QR---Cmput-301?type=desig
 
 ## **Download the pdf framework**
 [figma2.pdf](https://github.com/CMPUT301W24T15/SyncQR/files/14307433/figma2.pdf)
-
-![](https://github.com/CMPUT301W24T15/SyncQR/files/14307433/figma2.pdf)
+![Starting Page](https://github.com/CMPUT301W24T15/SyncQR/assets/122125461/2cbd967c-fac3-4153-af78-462a84831c9d)
