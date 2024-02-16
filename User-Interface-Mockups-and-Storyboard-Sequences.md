@@ -1,6 +1,5 @@
 # User Interface Mockups:
 
-***
 
 ![2024-02-16_002234](https://github.com/CMPUT301W24T15/SyncQR/assets/97127926/cb95fa2f-9867-4ea0-af0a-a91ca73c0dd6)
 ![2024-02-16_002106](https://github.com/CMPUT301W24T15/SyncQR/assets/97127926/3b878060-82b4-4ac7-bdaa-af2c3c10cda5)
@@ -11,7 +10,6 @@
 
 # Storyboard Sequences
 
-***
 
 <img width="513" alt="image" src="https://github.com/CMPUT301W24T15/SyncQR/assets/97127926/e940a24e-20e0-4066-a38a-37cb7741e72f">
 
