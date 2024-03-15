@@ -7,7 +7,7 @@ Requirements: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/vie
 # 1. Group Member
 | CCID | Username |
 |----------------|---------------|
-| zhiyua15 | ZHIYUA15 |
+| zhiyua15 | ZHIYUA15 | quit |
 | hanqin10 | henryzhu0906 |
 | kmiao | Kiyuu-o |
 | yiqing17 | oct31yrika |
@@ -18,7 +18,8 @@ Requirements: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/vie
 * [Meeting 1](https://github.com/CMPUT301W24T15/SyncQR/wiki/Meeting-1:--Feb-11,-2024)
 * [Meeting 2](https://github.com/CMPUT301W24T15/SyncQR/wiki/Meeting-2:-Feb-14,-2024)
 * [Meeting 3](https://github.com/CMPUT301W24T15/SyncQR/wiki/Meeting-3:-Feb-28,-2024)
-* [Meeting 4]()
+* [Meeting 4](https://github.com/CMPUT301W24T15/SyncQR/wiki/Meeting-4:-Mar-6,-2024)
+* [Meeting 5](https://github.com/CMPUT301W24T15/SyncQR/wiki/Meeting-4:-Mar-6,-2024)
 
 ***
 
