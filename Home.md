@@ -6,8 +6,8 @@ Requirements: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/vie
 
 # 1. Group Member
 | CCID | Username |
-|----------------|---------------|---------------|
-| zhiyua15 | ZHIYUA15 | Quit |
+|----------------|---------------|
+| zhiyua15 | Quit |
 | hanqin10 | henryzhu0906 |
 | kmiao | Kiyuu-o |
 | yiqing17 | oct31yrika |
