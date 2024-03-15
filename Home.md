@@ -17,6 +17,8 @@ Requirements: [Descrption on Eclass](https://eclass.srv.ualberta.ca/mod/page/vie
 # 2. Meeting Record
 * [Meeting 1](https://github.com/CMPUT301W24T15/SyncQR/wiki/Meeting-1:--Feb-11,-2024)
 * [Meeting 2](https://github.com/CMPUT301W24T15/SyncQR/wiki/Meeting-2:-Feb-14,-2024)
+* [Meeting 3](https://github.com/CMPUT301W24T15/SyncQR/wiki/Meeting-3:-Feb-28,-2024)
+* [Meeting 4]()
 
 ***
 
