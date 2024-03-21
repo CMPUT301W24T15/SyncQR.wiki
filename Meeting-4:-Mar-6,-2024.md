@@ -4,5 +4,5 @@
 * Duration: ~1h
 ## Content
 * Ask TA questions about the Project Part 3
-* Discuss the finished work of Project Part E
-* Summarize the work left and allocate the work to each group member
+* Discuss the finished work of Project Part 3
+* Summarize the work left and allocate the work to each group member. Details are shown on the backlog.
