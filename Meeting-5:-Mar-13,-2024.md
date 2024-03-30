@@ -6,4 +6,8 @@
 * Demo our work to TA
 * Ask TA questions about the Project 
 * Discuss the undebugged classes and methods from Project Part 3
-* Summarize the work left and allocate the work to each group member. Details are shown on the backlog.
+* Summarize the work left and allocate the work to each group member.
+> 1. Xin works on Attendee and Administrator Classes and UML Diagram and JavaDoc description in codes
+> 2. Yiqing works on Organizer Class and generates JavaDoc
+> 3. Kevin and Hiren work on Database and Event Classes
+> 4. Henry works on Profile Class
