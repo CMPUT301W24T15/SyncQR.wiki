@@ -7,11 +7,11 @@
 * Ask TA questions about the Project 
 * Discuss the undebugged classes and methods from Project Part 3
 * Summarize the work left and allocate the work to each group member.
-> 1. Xin works on Attendee and Administrator Classes and UML Diagram and JavaDoc description in codes
-> > Add Attendee and Administrator XML files
+> 1. Xin works on Attendee and Administrator Classes
+> > Add Notification, Finish AttendDashboard
 > 2. Yiqing works on Organizer Class and generates JavaDoc
-> > Add Organizer folder
+> > Finish CreateeEvent
 > 3. Kevin and Hiren work on Database and Event Classes
-> > Add EventListActivity, EventDetailActivity; Upload homepage.xml
+> > Finish Edit/Searching Profile methods, EventListActivity, EventDetailActivity
 > 4. Henry works on Profile Class
-> > Add ProfileActivity; Modify MainActivity
+> > Finish Edit/Searching Profile methods
