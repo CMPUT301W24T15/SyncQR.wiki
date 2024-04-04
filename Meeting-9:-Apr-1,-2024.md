@@ -8,4 +8,5 @@
 > 1. Xin work on Event display and Profile save/get
 > 2. Yiqing work on Location Tracking System
 > 3. Hiren work on Firebase Storage
-> 4. Henry work on generate and upload image in Profile
+> 4. Kevin work on Modify Login System
+> 5. Henry work on generate and upload image in Profile
