@@ -14,19 +14,21 @@
 | Build connection betweet its instance and its owner | User, Attendee|
 
 
-
 ## QRCodeGenerator
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| Generates a reusable QR Code for checking-in | Event |
-| Generates a unique promotion QR Code | Event |
+| Generates a unique QR Code for checking-in | Event, Checkin |
+| Generates a unique promotion QR Code | Event, Checkin |
 
-## CheckinSystem
+## Checkin
 
 | Responsibility | Collaborators |
 |----------------|---------------|
 | Recognizes a QRCode and check-in to the corresponding event | Event |
+| Allow upload and access all data from db | Firebase, Database |
+| Allow data to be displayed on organizer's dashboard and UI| |Organizer, Activity, Fragement, Adapter|
+| Allow real-time update ||Adatper|
 
 ## LocationTracking
 
