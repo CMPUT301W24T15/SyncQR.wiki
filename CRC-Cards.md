@@ -3,11 +3,17 @@
 | Responsibility | Collaborators |
 |----------------|---------------|
 | Knows its poster |  |
-| Knows its QR Code for checking-in | QRCodeGenerator, CheckinSystem |
-| Knows the list of attendees checked in |  |
-| Knows its promotion QR Code |  |
-| Knows its map showing where the users are checking-in from |  |
-| Knows how many times each attendee has checked into the event | Organizer, Attendee |
+| Knows its attendee limit|  |
+| Knows its date|  |
+| Knows its location|  |
+| Knows its id|  |
+| Knows its descprition|  |
+| Knows its organizer information|  |
+| Knows its QR Code for checking-in | QRCodeGenerator, Checkin|
+| Allow upload and access all data from db | Firebase, Database|
+| Build connection betweet its instance and its owner | User, Attendee|
+
+
 
 ## QRCodeGenerator
 
