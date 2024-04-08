@@ -88,3 +88,41 @@
 | Responsibility | Collaborators |
 |----------------|---------------|
 | Allow system to accquire or update data when needed | Organizer, Administrator |
+
+## Activity
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Able to display the dashboard|User|
+| Able to send user to different UI|User|
+| Able to ask user for various permission|User|
+
+## Fragment
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Able to display the different UI|User|
+| Able to display events|Events|
+| Able to display map|View|
+| Able to transfer between different fragments|Fragments|
+
+## Dialog
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Able to display short information|Organizer, Attendee, User|
+| Able to transfer between different fragments|Fragments|
+| Able to generate qrcode, and send notification | QRCodeGenerator, Notification|
+
+## Adapter
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Able to display expandable checkin lists(3)|Organizer, Attendee, User, Eevnt|
+| Able to display milestone for different events|Activity, Event, Checkin|
+| Able to display all availbale events |Attendee|
+| Able to display created / signup events |Attendee, Organizer|
+
+## Notification
+| Responsibility | Collaborators |
+|----------------|---------------|
+| Store eventID, Name, and the message |Firebase, Database|
+| Allow Organizer to create and push |Organizer|
+| Allow Attendee to recevie |Attendee|
+
