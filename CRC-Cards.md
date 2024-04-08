@@ -30,11 +30,6 @@
 | Allow data to be displayed on organizer's dashboard and UI |Organizer, Activity, Fragement, Adapter|
 | Allow real-time update |Adatper|
 
-## LocationTracking
-
-| Responsibility | Collaborators |
-|----------------|---------------|
-| Knows the location of user | User |
 
 ## Profile
 
@@ -49,20 +44,34 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| Edits the option of enable or disable geolocation tracking for event verification | LocationTracking |
+| Edits the option of enable or disable geolocation tracking for event verification | Checkin |
+|Able to sign up an event|Event, Checkin|
+|Able to check in an event|Event, Checkin|
+|Able to scan differende QRcode|QRcode generator|
 
 ## Organizer
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| Knows the events created | Event |
-| Edits the events created (adding poster, changing information) | Event |
+| Able to create events | Event, Checkin |
+| Able to generate or upload QR code | QRCodeGenerator, Checkin|
+| Able to see the milestones |Adatpter, Checkin, Event|
+| Able to have an account|User|
+| Able to load a map and see where users checkedin|Fragment|
+| Able to see all checkin statistics| Checkin, Event|
+| Able to generate promotion QRcodes|QRCodeGenerator|
+| Able to Share to other app|Activity|
+| Able to have its own dashboard and UI |Fragments, Activity, Dialog|
 
 ## Attendee
 
 | Responsibility | Collaborators |
 |----------------|---------------|
+|Able to have an account|User|
 | Receive push notifications with important updates from the event organizers | Profile, Event |
+| Able to see the event they signed up|Adapter, Event, Checkin|
+| Able to quit an event||Checkin, Event|
+| Able to have its own dashboard and UI |Fragments, Activity, Dialog|
 
 ## Administrator
 
@@ -78,6 +87,4 @@
 ## Database
 | Responsibility | Collaborators |
 |----------------|---------------|
-| Store all information about events | Event |
-| Store all information about user profiles | Profile |
 | Allow system to accquire or update data when needed | Organizer, Administrator |
