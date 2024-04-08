@@ -27,8 +27,8 @@
 |----------------|---------------|
 | Recognizes a QRCode and check-in to the corresponding event | Event |
 | Allow upload and access all data from db | Firebase, Database |
-| Allow data to be displayed on organizer's dashboard and UI| |Organizer, Activity, Fragement, Adapter|
-| Allow real-time update ||Adatper|
+| Allow data to be displayed on organizer's dashboard and UI |Organizer, Activity, Fragement, Adapter|
+| Allow real-time update |Adatper|
 
 ## LocationTracking
 
